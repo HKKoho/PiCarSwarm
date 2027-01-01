@@ -1,6 +1,6 @@
 # PiCarSwarm
 
-Coordinating a **team of Pi-based cars** to race against another team — borrowing OpenClaw's swarm-orchestration vocabulary (coordinator + workers, `race`/`all`-style strategies) for the team-level decisions, and `robot-ai-one-junior`'s safety discipline (AI suggests, code checks, robot acts) for keeping every individual car safe regardless of what the team coordinator says.
+Coordinating a **team of Pi-based cars** to race against another team — borrowing OpenClaw's swarm-orchestration vocabulary (coordinator + workers, `race`/`all`-style strategies) for the team-level decisions, and [`robot-ai-one-junior`](https://github.com/HKKoho/robot-ai-one-junior)'s safety discipline (AI suggests, code checks, robot acts) for keeping every individual car safe regardless of what the team coordinator says.
 
 ## The core idea
 
